@@ -48,3 +48,11 @@ export const CustomColor: Story = {
     }
 }
 
+export const BackgroundColor: Story = {
+    args: {
+        label: "Background color label",
+        fontColor: "#ffffff",
+        backgroundColor: "#008cffff"
+    }
+}
+
